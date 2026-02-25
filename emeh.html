@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>REGISTRATION</title>
+  <style>
+    /* Remove margin and prevent scrollbars */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Style for the background video */
+    .bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* Style for form content */
+    .form-container {
+      position: relative;
+      z-index: 1;
+      padding: 30px;
+      color: white;
+      background: rgba(0, 0, 0, 0.5); /* semi-transparent background for readability */
+      width: fit-content;
+      margin: auto;
+      margin-top: 50px;
+      border-radius: 10px;
+    }
+
+    label, input {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop class="bg-video">
+    <source src="vlogger.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+
+  <!-- Form Content -->
+  <center>
+    <h1 style="font-size: 6em; color: white;">REGISTRATION</h1>
+  </center>
+
+  <div class="form-container">
+    <form>
+      <label for="fname"><b>Name:</b></label><br>
+      <input type="text" id="lname" name="lname">
+      <input type="text" id="fname" name="fname">
+      <input type="text" id="mname" name="mname"><br>
+      <label for="lname">Last name</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <label for="fname">First name</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <label for="mname">Middle name</label>
+      <br><br><br>
+
+      <label for="address"><b>Address:</b></label><br>
+      <input type="text" id="unit" name="unit">
+      <input type="text" id="street" name="street">
+      <input type="text" id="brgy" name="brgy"><br>
+      <label for="unit">Unit</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <label for="street">Street</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <label for="brgy">Barangay</label>
+      <br><br><br>
+
+      <label for="fname"><b>Gender</b></label><br>
+      <input type="radio" id="mgen" name="gender" value="Male"><label for="mgen">Male</label><br>
+      <input type="radio" id="fgen" name="gender" value="Female"><label for="fgen">Female</label>
+      <br><br><br>
+
+      <label for="fname"><b>Theme:</b></label>
+      <input type="checkbox" id="drama" name="fav_theme" value="Drama">
+      <label for="drama">Drama</label>
+      <input type="checkbox" id="action" name="fav_theme" value="Action">
+      <label for="action">Action</label>
+      <input type="checkbox" id="horror" name="fav_theme" value="Horror">
+      <label for="horror">Horror</label>
+      <br><br><br>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+</body>
+</html>
